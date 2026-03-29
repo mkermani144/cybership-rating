@@ -81,6 +81,9 @@ Stubbed integration tests cover:
 
 - extensive, detailed review of whole AI generated code
 - make it a http service: expose via a http server, dockerize, etc.
+- retries / resilience: current retry = once on rate `401`; richer retry policy + possible circuit breaker can be added
+- parse-first everywhere: some boundary shapes still use TS types/interfaces instead of parse-first schemas
+- multi-carrier same-instance support: current model is switchable, but one carrier per service instance
 - proper database usage; current: in-memory token repo only
 - real recorded sandbox payload tests can be added once credentials exist
 
